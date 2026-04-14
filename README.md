@@ -15,6 +15,9 @@ To address these limitations, this study proposes FST-MNet - a spatiotemporal mu
 
 ## ⚙️  Requirements
 The model code is based on PyTorch and has the following core dependencies:
+
 Python >= 3.8
+
 PyTorch >= 1.9.0
+
 Other auxiliary libraries are not yet listed (will be supplemented with complete requirements. txt after the paper is received)
